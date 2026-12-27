@@ -79,7 +79,18 @@ To become a skilled VLSI Engineer and contribute to innovative semiconductor and
 <h2 align="center">🛠️ Languages & Tools</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,arduino,git,github,vscode" />
+  <h2 align="center">🛠️ Languages & Tools</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,arduino,github" />
+</p>
+
+<p align="center">
+  <b>Electronics Simulation:</b> Wokwi
+  <br>
+  <b>HDL Simulation:</b> EDA Playground
+  <br>
+  <b>Currently Learning:</b> SystemVerilog
 </p>
 
 <h2 align="center">📊 GitHub Statistics</h2>
@@ -90,6 +101,18 @@ To become a skilled VLSI Engineer and contribute to innovative semiconductor and
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=KeerthanaMadhayan&theme=tokyonight" />
+</p>
+
+<h2 align="center">📫 Connect With Me</h2>
+
+<p align="center">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=keerthana03082008@gmail.com" target="_blank">
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+  <a href="https://www.linkedin.com/in/keerthana-madhayan">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
 </p>
 ---
 
