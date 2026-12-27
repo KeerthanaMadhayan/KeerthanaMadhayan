@@ -76,9 +76,6 @@
 
 To become a skilled VLSI Engineer and contribute to innovative semiconductor and chip design technologies.
 
-<h2 align="center">🛠️ Languages & Tools</h2>
-
-<p align="center">
   <h2 align="center">🛠️ Languages & Tools</h2>
 
 <p align="center">
