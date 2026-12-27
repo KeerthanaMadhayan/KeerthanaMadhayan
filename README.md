@@ -76,6 +76,21 @@
 
 To become a skilled VLSI Engineer and contribute to innovative semiconductor and chip design technologies.
 
+<h2 align="center">🛠️ Languages & Tools</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,arduino,git,github,vscode" />
+</p>
+
+<h2 align="center">📊 GitHub Statistics</h2>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=KeerthanaMadhayan&show_icons=true&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=KeerthanaMadhayan&theme=tokyonight" />
+</p>
 ---
 
 <h3 align="center">✨ Learning | Exploring | Innovating ✨</h3>
